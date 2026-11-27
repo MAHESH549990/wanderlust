@@ -17,7 +17,7 @@
 .detail-heading h1 { margin-bottom: .2rem; font-size: clamp(1.65rem, 4vw, 2.4rem); }
 .detail-actions { display: flex; gap: .5rem; }
 .btn-delete { color: #a92f35; border: 1px solid #f0cdca; background: #fff6f5; }
-.detail-hero { display: block; width: 100%; max-height: 36rem; aspect-ratio: 16 / 8; object-fit: cover; border-radius: 1.1rem; }
+.detail-hero { display: block; width: min(100%, 56rem); max-height: 28rem; aspect-ratio: 16 / 8; margin: 0 auto; object-fit: cover; border-radius: 1.1rem; }
 .detail-columns { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 3rem; margin-top: 2rem; }
 .detail-host { display: flex; align-items: center; gap: .8rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
 .host-avatar { display: grid; width: 2.8rem; height: 2.8rem; place-items: center; border-radius: 50%; color: white; background: var(--brand); font-weight: 800; }
@@ -42,8 +42,8 @@
 .review-head span { color: var(--muted); font-size: .75rem; }
 .review-card p { margin: .7rem 0 .2rem; color: #48564e; font-size: .88rem; white-space: pre-line; }
 .text-button { padding: 0; border: 0; color: var(--brand-dark); background: transparent; font-size: .78rem; }
-.map-section { margin-top: 2.3rem; }
-.mapbox-container { min-height: 20rem; overflow: hidden; border: 1px solid var(--line); border-radius: 1rem; background: #edf1ed; }
+.map-section { width: min(100%, 56rem); margin: 2.3rem auto 0; }
+.mapbox-container { min-height: 16rem; height: clamp(16rem, 32vw, 22rem); overflow: hidden; border: 1px solid var(--line); border-radius: 1rem; background: #edf1ed; }
 .mapbox-container > p { padding: 1rem; color: var(--muted); }
 .form-page { width: min(100%, 54rem); margin: 0 auto; }
 .form-page-heading { width: 100%; }
